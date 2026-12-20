@@ -1,0 +1,19 @@
+{
+  "name": "signin-all",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-19",
+  "workers_dev": true,
+  "keep_vars": true,
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "5d6c6d57d97f468c9b84b7107533c9cd"
+    }
+  ],
+  "triggers": {
+    "crons": ["10 0 * * *"]
+  },
+  "observability": {
+    "enabled": true
+  }
+}
